@@ -1,0 +1,11 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+.hero {
+  background-image: linear-gradient(
+      rgba(0,0,0,0.5),
+      rgba(0,0,0,0.5)
+    ),
+    url("what-on-tap.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+}
